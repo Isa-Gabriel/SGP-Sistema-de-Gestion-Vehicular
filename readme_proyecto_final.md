@@ -43,7 +43,7 @@ Para garantizar rapidez de consulta, almacenamiento dinámico y seguridad en los
 
 * **Uso en el sistema:** Almacena los vehículos que se encuentran actualmente dentro del estacionamiento usando la placa como clave única y una lista con sus atributos (**\[hora_entrada, modelo_vehiculo, color_vehiculo\]**) como valor.
 
-* **¿Por qué esta estructura y no otra?** A diferencia de una lista donde buscar una placa requeriría recorrer elemento por elemento en tiempo lineal ($O(n)$), el diccionario utiliza tablas hash internas que permiten verificar duplicados, consultar datos y eliminar vehículos al salir en tiempo constante promedio ($O(1)$).
+* **¿Por qué esta estructura y no otra?** A diferencia de una lista donde buscar una placa requeriría recorrer elemento por elemento en tiempo lineal (O(n)), el diccionario utiliza tablas hash internas que permiten verificar duplicados, consultar datos y eliminar vehículos al salir en tiempo constante promedio (O(1)).
 
 ### 2. Lista (**list**) — **historial_ventas**
 
